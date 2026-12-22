@@ -1,0 +1,23 @@
+[project]
+name = "tapoled"
+version = "0.1.0"
+description = "Control a TP-Link Tapo L900 LED strip from your PC (Windows accent-color sync and more)."
+requires-python = ">=3.11"
+dependencies = [
+    "tapo>=0.7.4",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# Enables the WinRT UISettings accent path; registry fallback is used otherwise.
+winrt = ["winsdk>=1.0.0b10 ; platform_system == 'Windows'"]
+
+[project.scripts]
+tapoled = "tapoled.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tapoled"]

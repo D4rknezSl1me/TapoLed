@@ -1,0 +1,7 @@
+tapo>=0.7.4
+python-dotenv>=1.0
+
+# Optional. The accent color is read from the registry by default (no build
+# tools needed). Installing winsdk enables the WinRT UISettings path instead,
+# but it has no prebuilt wheel for some Python versions and may fail to build:
+#   pip install winsdk
